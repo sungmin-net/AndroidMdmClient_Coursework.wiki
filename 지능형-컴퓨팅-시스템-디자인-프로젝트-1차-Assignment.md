@@ -6,14 +6,18 @@
 ***
 
 # 대응계획
-* PPT 목차
+## PPT 목차
 1. Motivation - 지하철에서 몰카가 사회문제가 되고 있음. (1) why
 2. Idea - 유사 전과가 있는 사람의 핸드폰 사용을 제한하자. (1) what
-> 예상 사용 씬, 사용예시
-3. Background - Mobile Device Management 기술 (?) how
-> * Background - Android Mobile Device Management 기술 (?) how
->> 어떤것들을 할 수 있나? APIs....
->> 대략적 설계
-4. Value
-> 몰카 사회문제에 대응할 수 있음.
-> 다양한 Policy를 추가하여 확장할 수 있음. (e.g., 성범죄자의 특정앱 설치 금지)
+ * 예상 사용 씬, 사용예시, 아이디어 실현시 예상되는 가치 
+3. Background - Mobile Device Management 기술 (1) how
+ * Background - Android Mobile Device Management 기술 (3) how 
+    * 어떤것들을 할 수 있나? APIs....
+ * 관련논문 (.) how
+    * 논문 1 (3)
+    * 논문 2 (3)
+4. plan 
+ * 개발범위 (context diagram), 데모범위 (1) how
+ * 도전적인 Rsik 부분 (1) how 
+   * 위치감지, Android MDM기술 습득
+   * Risk 대응방안 (e.g., 지하철 wifi에서 특정 hidden SSID 송출)
