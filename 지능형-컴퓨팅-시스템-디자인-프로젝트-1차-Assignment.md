@@ -5,7 +5,7 @@
 
 ***
 # 산출물
-https://docs.google.com/presentation/d/1VaYUVicdY2k2NWSNDsj5dfq3BXvsxCxQyLg__3_i5fk/edit?usp=sharing
+* PPT >> https://docs.google.com/presentation/d/1VaYUVicdY2k2NWSNDsj5dfq3BXvsxCxQyLg__3_i5fk/edit?usp=sharing
 
 # 대응계획
 ## PPT 목차
