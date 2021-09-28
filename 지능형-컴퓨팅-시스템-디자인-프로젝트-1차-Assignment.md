@@ -4,6 +4,8 @@
 * 제출: 10/5 오전 11시30분, 연구실(301-503)에서 발표
 
 ***
+# 산출물
+https://docs.google.com/presentation/d/1VaYUVicdY2k2NWSNDsj5dfq3BXvsxCxQyLg__3_i5fk/edit?usp=sharing
 
 # 대응계획
 ## PPT 목차
